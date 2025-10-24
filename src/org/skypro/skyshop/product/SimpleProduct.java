@@ -1,16 +1,14 @@
 package org.skypro.skyshop.product;
 
 public class SimpleProduct extends Product {
-    private double price;
-
+    // Конструктор: вызывает super из Product
     public SimpleProduct(String name, double price) {
-        super(name);
-        this.price = price;
+        super(name, price);  // Инициализирует name, price, special=false
     }
 
     @Override
     public double getPrice() {
-        return price;
+        return super.getPrice();  // Базовая цена, без скидок
     }
 
     @Override
@@ -20,6 +18,6 @@ public class SimpleProduct extends Product {
 
     @Override
     public String toString() {
-        return getName() + ": " + getPrice();  // Формат: "Хлеб: 50.0"
+        return getName() + ": " + getPrice();  // "Яблоко: 30.0"
     }
 }

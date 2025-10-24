@@ -68,7 +68,7 @@ public class ProductBasket {
         }
     }
 
-    // Опциональный getter для продуктов (для отладки или JSP в веб-версии)
+
     public Product[] getProducts() {
         return products;
     }
